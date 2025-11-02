@@ -1,0 +1,14 @@
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\bin\Debug\net8.0\DemoProject.App.exe
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\bin\Debug\net8.0\DemoProject.App.deps.json
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\bin\Debug\net8.0\DemoProject.App.runtimeconfig.json
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\bin\Debug\net8.0\DemoProject.App.dll
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\bin\Debug\net8.0\DemoProject.App.pdb
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.AssemblyInfoInputs.cache
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.AssemblyInfo.cs
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.csproj.CoreCompileInputs.cache
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.dll
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\refint\DemoProject.App.dll
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.pdb
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\DemoProject.App.genruntimeconfig.cache
+C:\Users\zarifatb\source\repos\DemoProject\DemoProject.App\obj\Debug\net8.0\ref\DemoProject.App.dll
